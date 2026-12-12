@@ -1,6 +1,6 @@
 from pydantic import BaseModel
 
-class RecipeBase
+class RecipeBase(BaseModel):
     name: str
     descriptions: Optional[str] = None
     ingredients: str
