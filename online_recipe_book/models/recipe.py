@@ -12,4 +12,5 @@ class RecipeBase(BaseModel):
 class RecipeCreate(RecipeBase):
     pass
 
-class Recipe
+class Recipe(RecipeBase):
+    id: int
