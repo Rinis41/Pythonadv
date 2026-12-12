@@ -1,4 +1,4 @@
-from pydantic import basemodel
+from pydantic import BaseModel
 
 class CategoryBase
 
